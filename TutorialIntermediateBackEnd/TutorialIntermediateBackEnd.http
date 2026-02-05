@@ -1,0 +1,6 @@
+@TutorialIntermediateBackEnd_HostAddress = http://localhost:5081
+
+GET {{TutorialIntermediateBackEnd_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
